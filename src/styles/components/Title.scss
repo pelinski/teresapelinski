@@ -1,7 +1,7 @@
 @use '../variables';
 
 #title {
-	overflow: hidden !important;
+	overflow: clip !important;
 	.h-red {
 		padding: 0;
 		z-index: -1000;
@@ -28,7 +28,7 @@
 	}
 
 	@media (max-width: #{variables.$ipad - 1px}) {
-		// overflow-y: auto !important;
+		overflow-y: auto !important;
 		.content {
 			padding: 0;
 		}
@@ -37,7 +37,7 @@
 			display: none;
 		}
 		.content {
-			margin-top: 7vh;
+			padding-top: 7vh;
 			span {
 				color: variables.$c0;
 				width: 100vw;
