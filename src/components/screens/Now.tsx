@@ -1,6 +1,5 @@
 import { useState, useEffect, JSX } from 'react'
 import { useLocation } from 'react-router-dom'
-import ReactHtmlParser from 'react-html-parser'
 
 interface Post {
 	slug: string
@@ -34,7 +33,7 @@ export const Now: React.FC = (): JSX.Element => {
 				{posts.map((post) => (
 					<div className='news-post' key={post.slug}>
 						<h2 className='news-date'>{new Date(post.date).toLocaleDateString()}</h2>
-						<div className='news-content'>{ReactHtmlParser(post.content)}</div>
+						<div className='news-content' dangerouslySetInnerHTML={{ __html: post.content }} />
 					</div>
 				))}
 			</div>

@@ -31,5 +31,15 @@
 			{ "url": "https://github.com/pelinski/crnn_multitask_adt/blob/main/report.pdf", "linkName": "Report" }
 		],
 		"image": "/content/items/images/adt.png"
+	},
+	{
+		"id": "la-ermita-records",
+		"title": "La Ermita Records",
+		"shortDescription": "Record Label",
+		"date": "est. 2019",
+		"filters": ["music"],
+		"description": "Record label and distro I started back in 2019, where I have co-edited a couple of vinyl releases, mostly post-hxc and screamo music. ",
+		"links": [{ "url": "https://laermitarecords.bandcamp.com/", "linkName": "Bandcamp" }],
+		"image": "/content/items/images/ermita.jpg"
 	}
 ]

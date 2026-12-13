@@ -124,59 +124,31 @@
 		transform: translate(0, 0) rotate(0deg);
 	}
 }
-
 .bounce {
-	display: inline-block;
-	vertical-align: middle;
-	animation: float1 7s ease-in-out infinite;
-	transform-origin: center;
-	transform: scale(0.1); // Less movement (reduces the effective range)
+    display: inline-block;
+    vertical-align: middle;
+    transform-origin: center;
+    animation: float1 7s ease-in-out infinite;
+    animation-delay: -1s;
 
-	// This will apply different animations but not predictably
-	&:nth-of-type(1n) {
-		animation-name: float1;
-		animation-delay: 5s;
-	}
-	&:nth-of-type(2n) {
-		animation-name: float2;
-		animation-delay: 2s;
-	}
-	&:nth-of-type(3n) {
-		animation-name: float3;
-		animation-delay: 3s;
-	}
-	&:nth-of-type(4n) {
-		animation-name: float4;
-		animation-delay: 4s;
-	}
-	&:nth-of-type(5n) {
-		animation-name: float5;
-		animation-delay: 5s;
-	}
-	&:nth-of-type(6n) {
-		animation-name: float6;
-		animation-delay: 1s;
-	}
-	&:nth-of-type(7n) {
-		animation-name: float7;
-		animation-delay: 3s;
-	}
-	&:nth-of-type(8n) {
-		animation-name: float1;
-		animation-delay: 4s;
-	}
-	&:nth-of-type(9n) {
-		animation-name: float2;
-		animation-delay: 2s;
-	}
+    &:nth-of-type(7n + 1) { animation-name: float1; animation-delay: -5s; }
+    &:nth-of-type(7n + 2) { animation-name: float2; animation-delay: -2s; }
+    &:nth-of-type(7n + 3) { animation-name: float3; animation-delay: -3s; }
+    &:nth-of-type(7n + 4) { animation-name: float4; animation-delay: -4s; }
+    &:nth-of-type(7n + 5) { animation-name: float5; animation-delay: -6s; }
+    &:nth-of-type(7n + 6) { animation-name: float6; animation-delay: -1s; }
+    &:nth-of-type(7n + 7) { animation-name: float7; animation-delay: -3.5s; }
 
-	&.expanded {
-		z-index: 100;
-		animation-duration: 20s; // Slower
-		transform: scale(0.1); // Less movement (reduces the effective range)
-	}
+    &.expanded {
+        z-index: 100;
+        animation-duration: 20s;
+    }
 
-	&.frozen {
-		animation-play-state: paused;
-	}
+    &.frozen {
+        animation-play-state: paused;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bounce { animation: none; }
 }

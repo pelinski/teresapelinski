@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import ReactHtmlParser from 'react-html-parser'
 
 interface Post {
 	slug: string
@@ -32,7 +31,7 @@ export const BlogPost: React.FC<{ slug: string }> = ({ slug }) => {
 			<h1 className='blog-title h-red'>{post.title}</h1>
 			<h2 className='blog-date'>{new Date(post.date).toLocaleDateString()}</h2>
 
-			<div className='blog-content'>{ReactHtmlParser(post.content)}</div>
+			<div className='blog-content' dangerouslySetInnerHTML={{ __html: post.content }} />
 
 			<span className='blog-tags h-green'>Tags: {post.tags.join(', ')}</span>
 		</div>
