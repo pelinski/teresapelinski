@@ -1,0 +1,329 @@
+{
+	"Papers": {
+		"Journal Papers": ["PelinskiOS", "PelinskiJNMR"],
+		"Conference Papers with Associated Publication": ["Shier2026", "PelinskiPybela", "PelinskiPipeline", "Haki2023", "Haki2022", "Pelinski2022", "Pelinski2021c"],
+		"Conference Papers without Associated Publication": ["Pelinski2026_4S", "McPherson2026", "Pelinski2026_AIMS", "Pelinski2024_CodeAs", "Pelinski2023_CHI", "Pelinski2022_Anomaly"],
+		"Preprints": ["Bindi2023"]
+	},
+	"Workshops": ["Jourdan2024a", "Martin2024", "Armitage2023", "Pelinski2022"],
+	"Talks": ["Pelinski2025", "Pelinski2025a", "Pelinski2025b", "Pelinski2024", "Pelinski2023", "Pelinski2022c"],
+	"Dissemination": [
+		{
+			"id": "2023-audio-programmer",
+			"date": "2023-03",
+			"description": "Talk at the Audio Programmer YouTube channel: \"Toward Prototyping with Neural Networks on Embedded Hardware\"",
+			"type": "talk",
+			"url": "https://www.youtube.com/live/eEqZJ41PbpQ?feature=share&t=364"
+		},
+		{
+			"id": "2022-bela-interview",
+			"date": "2022-09",
+			"description": "Interview at the Bela Blog: 'Bela's First PhD Student: Interview with Teresa Pelinski about AI, Embedded Computing and Musical Instruments'",
+			"type": "media",
+			"url": "https://blog.bela.io/bela-phd-sponsorship/"
+		},
+		{
+			"id": "2022-afternet-podcast",
+			"date": "2022-06",
+			"description": "Interview at La Casa Encendida's Afternet Podcast (in Spanish)",
+			"type": "media",
+			"url": "https://radio.lacasaencendida.es/programas/the-afternet/"
+		}
+	],
+	"Gigs": [
+		{
+			"id": "2024-12-03",
+			"date": "2024-12-03",
+			"description": "Teresa Pelinski at Low Stakes, High Spirits",
+			"venue": "St Giles Church Crypt, Camberwell, London",
+			"links": [
+				{
+					"url": "/gigs/2024-12-03_lowstakes.png",
+					"linkName": "poster"
+				}
+			]
+		},
+		{
+			"id": "2024-11-26",
+			"date": "2024-11-26",
+			"description": "Teresa Pelinski at Goldsmiths EMS Live",
+			"venue": "Goldsmiths, University of London",
+			"links": [
+				{
+					"url": "/gigs/2024-11-26_ems.jpg",
+					"linkName": "picture"
+				}
+			]
+		},
+		{
+			"id": "2024-06",
+			"date": "2024-06",
+			"description": "with the Goldsmiths No Input Ensemble",
+			"venue": "Goldsmiths, University of London",
+			"links": [
+				{
+					"url": "https://goldsmithsems.bandcamp.com/album/circuits-1",
+					"linkName": "bandcamp"
+				}
+			]
+		},
+		{
+			"id": "2023-11-17",
+			"date": "2023-11-17",
+			"description": "Adam Barkley + Teresa Pelinski",
+			"venue": "Augmented Instruments Lab concert, Queen Mary University of London",
+			"links": [
+				{
+					"url": "/gigs/2023-11-17_ail.png",
+					"linkName": "poster"
+				},
+				{
+					"url": "https://www.dropbox.com/scl/fi/9mr518clduo2gfzahe5zu/seisix6-nov-2023.mp4?rlkey=lxa8hb4jak30y133h4zrrf4b8&dl=0",
+					"linkName": "video"
+				}
+			]
+		},
+		{
+			"id": "2023-10-28",
+			"date": "2023-10-28",
+			"description": "with Muerte En El Parque",
+			"venue": "The Waiting Room",
+			"links": [
+				{
+					"url": "/gigs/2023-10-28_the-waiting-room.jpeg",
+					"linkName": "poster"
+				}
+			]
+		},
+		{
+			"id": "2023-09-10",
+			"date": "2023-09-10",
+			"description": "with Muerte En El Parque",
+			"venue": "New River Studios",
+			"links": [
+				{
+					"url": "/gigs/2023-09-10_new-river-studios.JPG",
+					"linkName": "poster"
+				}
+			]
+		},
+		{
+			"id": "2023-08-05",
+			"date": "2023-08-05",
+			"description": "with Muerte En El Parque",
+			"venue": "Rally Festival London",
+			"links": []
+		},
+		{
+			"id": "2023-06-23",
+			"date": "2023-06-23",
+			"description": "with the Goldsmiths Laptop Ensemble",
+			"venue": "Goldsmiths, University of London",
+			"links": [
+				{
+					"url": "/gigs/2023-06-23_laptop-ensemble.jpeg",
+					"linkName": "poster"
+				}
+			]
+		},
+		{
+			"id": "2023-05-13",
+			"date": "2023-05-13",
+			"description": "with the Goldsmiths Laptop Ensemble",
+			"venue": "Goldsmiths, University of London",
+			"links": [
+				{
+					"url": "https://www.youtube.com/watch?v=1tDEkIoebIQ",
+					"linkName": "video"
+				}
+			]
+		},
+		{
+			"id": "2023-04-24",
+			"date": "2023-04-24",
+			"description": "with the Goldsmiths Laptop Ensemble",
+			"venue": "Goldsmiths, University of London",
+			"links": []
+		},
+		{
+			"id": "2022-12-01",
+			"date": "2022-12-01",
+			"description": "Teresa Pelinski",
+			"venue": "Work In Progress, Queen Mary University of London",
+			"links": [
+				{
+					"url": "/gigs/2022-12-01_wip.jpeg",
+					"linkName": "poster"
+				}
+			]
+		}
+	],
+	"Projects": [
+		{
+			"id": "faab-hyperparams",
+			"title": "Surfing Hyperparameters",
+			"date": "2024-2025",
+			"filters": ["phd"],
+			"description": "A collaboration with <a href='https://www.adampultz.com/about.html'>Adam Pultz Melbye</a> and their Feedback-Actuated Augmented Bass (FAAB). We created a system that switched between different deep learning models for sound processing based on what Adam played on the FAAB. What started as an exploration of the materiality of deep learning models in performance became a reflection on how technology shapes our aesthetic expectations in music-making. This was my first major project using <a href='https://www.tandfonline.com/doi/full/10.1080/09298215.2024.2442348'>Technical Practice Research</a> as a methodology. A paper is currently under review (expected late 2026).",
+			"links": [
+				{ "url": "https://github.com/pelinski/faab-hyperparams", "linkName": "Code" },
+				{ "url": "https://www.dropbox.com/scl/fi/iu1bzrrxogfcnauv1i48a/faab-hyperparams.mp4?rlkey=fxoth2w7hp3cotawcpibby3nm&st=yufr2djb&dl=0", "linkName": "Performance Video" }
+			],
+			"shownAt": [
+				{
+					"venue": "Embedding Algorithms Workshop",
+					"date": "2024-07-26",
+					"url": "https://www.federicovisi.com/embedding-algorithms-workshop/"
+				}
+			],
+			"image": "/content/items/images/faab.png"
+		},
+		{
+			"id": "pybela",
+			"title": "pybela",
+			"date": "2023-2025",
+			"filters": ["phd"],
+			"description": "pybela is a Python library for connecting <a href='https://bela.io/'>Bela</a> (an embedded audio platform) to a host computer. pybela enables real-time, high-bandwidth, bidirectional data streaming between physical computing environments and data-driven workflows. It supports multiple modes including streaming, logging, monitoring, and control. The two main use cases are: (1) recording high-bandwidth datasets from audio and sensor signals, and (2) live performance scenarios where sensor data is streamed to a laptop for processing–for example, running a deep learning model on the host computer during a performance. The library's development started as part of a 6-month internship at Bela in 2023 and I continued to develop it during my PhD.",
+			"links": [
+				{ "url": "https://github.com/pelinski/pybela", "linkName": "Code" },
+				{
+					"url": "/documents/2025-nime-pybela.pdf",
+					"linkName": "Paper"
+				},
+				{
+					"url": "/documents/pybela-nime-2025-poster.png",
+					"linkName": "Poster"
+				}
+			],
+			"image": "/content/items/images/pybela.jpg"
+		},
+		{
+			"id": "officium",
+			"title": "Officium",
+			"shortDescription": "Noods Radio Residency",
+			"date": "2023",
+			"filters": ["music"],
+			"description": "'Officium' was a monthly radio show I co-hosted with Adam Barkley at <a href='https://www.noodsradio.com/'>Noods Radio</a> (Bristol, UK). It always aired on a Sunday morning and we  played religious choral music of various eras and traditions. Having had some experience making electronic music DJ mixes, it was really fun to mix choral songs.<br/>This was our show description: 'Adam Barkley and Teresa Pelinski's Saturday morning service on Noods Radio, Officium, spans an all-encompassing range of sacred and devotional musics to ease those aching souls. Expect twelfth-century chants, transcendental minimalism and a deep dive into contemporary and classical choral goodness.'",
+			"links": [{ "url": "https://www.noodsradio.com/residents/officium", "linkName": "Episodes at Noods Radio" }],
+			"image": "/content/items/images/officium.jpeg"
+		},
+		{
+			"id": "noshell",
+			"title": "no shell, just a voice",
+			"date": "2021-2022",
+			"filters": ["music"],
+			"shortDescription": "Phonos Foundation Residency",
+			"description": "An audio piece and webzine exploring artificially generated voices that have a 'ghost' but no shell, no body. Using deep learning (Wavenet), I trained a voice on digitized tape recordings from ethnomusicological interviews my father conducted in the 1990s in La Todolella, a small village in Castellón. The piece reflects on the voice in its direct, unseen, artificial, and recorded forms—voices that are never 'just voices,' but carry the weight of memory, place, and the people who spoke them. Most of those interviewed have since passed away, making this both a technical exploration and an act of listening to recordings that may never be heard again. Released on <a href='https://lamembrana.bandcamp.com/'>la membrana</a> netlabel with an accompanying <a href='https://noshell.teresapelinski.com/'>webzine</a>. Developed from coursework in Computational Creativity and expanded during a Phonos Foundation residency (2021-2022).",
+			"shownAt": [
+				{
+					"venue": "Visiones Sonoras 17: Festival Internacional de Música y Nuevas Tecnologías (México)",
+					"date": "2021-09",
+					"url": "https://www.youtube.com/watch?v=ikx-Uhnh_d8"
+				},
+				{
+					"venue": "TeslaFM Radio",
+					"date": "2021-09",
+					"url": "https://teslafm.net/los-archivos-phonos-15/"
+				},
+				{
+					"venue": "Work In Progress, Queen Mary University of London",
+					"date": "2021-12-02",
+					"url": "/gigs/2021-12-02_wip.jpeg"
+				}
+			],
+			"links": [
+				{ "url": "https://noshell.teresapelinski.com/", "linkName": "Webzine + essay" },
+				{ "url": "https://lamembrana.bandcamp.com/album/no-shell-just-a-voice", "linkName": "Bandcamp" }
+			],
+			"videos": ["https://player.vimeo.com/video/663434042?h=439613d804&title=0&portrait=0", "https://www.youtube.com/embed/BDWi4_JKinU"],
+			"image": "/content/items/images/noshell.png"
+		},
+		{
+			"id": "infilling",
+			"title": "Generating Drum Loops",
+			"shortDescription": "Master Thesis",
+			"description": "This project explored AI-assisted drum composition through pattern completion. Along with my supervisors <a href='https://behzadhaki.com/'>Dr Behzad Haki</a> and <a href='https://www.upf.edu/web/sergi-jorda'>Prof Sergi Jordà</a> I developed Transformer Groove Infilling, a neural network that suggests additional drum events to complement incomplete drum patterns—imagine sketching a few hits of a beat and having the system propose stylistically consistent fills. Unlike previous RNN-based approaches that process patterns sequentially (emphasizing temporal proximity), the Transformer architecture uses self-attention mechanisms to capture relationships across the entire pattern, enabling faster parallel training. A key contribution of the approach is a direct audio representation that allows the model to work with audio loops directly, bypassing the need for symbolic transcription and tokenization. I trained several model variants for different infilling tasks: adding closed hi-hats, completing kick and snare patterns, and free-form loop completion. This was my Master's thesis for the Sound and Music Computing program at UPF Barcelona.",
+			"date": "2021",
+			"filters": ["smc"],
+			"links": [
+				{ "url": "https://zenodo.org/record/5554854", "linkName": "Thesis" },
+				{ "url": "https://www.youtube-nocookie.com/embed/c0vCFT8gLi8", "linkName": "Presentation" }
+			],
+			"image": "/content/items/images/infilling.png"
+		},
+		{
+			"id": "wekitunenator",
+			"title": "Wekitunenator",
+			"date": "2021",
+			"description": "A real-time voice effects instrument controlled by hand gestures and a MIDI controller. The twist: machine learning isn't used for precise control but as a discovery tool for unexpected sonic possibilities. Select effects with MIDI buttons, train mappings between hand positions and effect parameters on the fly, then explore—when the model encounters unseen gesture combinations, the results become unpredictable and surprising. This approach was inspired by Laetitia Sonami and Rebecca Fiebrink's <a href='https://www.nime.org/proc/nime2020_45/'>work</a> on ML as creative exploration rather than deterministic control. Built using Wekinator for mapping, lightweight hand tracking via video, and Reaper for audio processing. The entire workflow—recording, training, and running—can be controlled without touching a keyboard, making the training process itself part of the performance. Final project for Advanced Interface Design in the Sound and Music Computing Master's program at UPF Barcelona, developed with <a href='https://github.com/gonznm'>Gonzalo Nieto Montero</a>.",
+			"filters": ["smc"],
+			"videos": ["https://www.youtube.com/embed/M6bAb42s-lo"],
+			"links": [
+				{
+					"url": "https://github.com/gonski/wekitunenator",
+					"linkName": "Code"
+				},
+				{ "url": "https://www.youtube.com/watch?v=M6bAb42s-lo", "linkName": "Video" }
+			],
+			"image": "/content/items/images/wekitunenator.jpeg"
+		}
+	],
+	"Teaching": [
+		{
+			"id": "2025-c4dm",
+			"date": "Sept. 2025 - Jan. 2026",
+			"role": "Associate Lecturer",
+			"module": "Coding for Digital Media",
+			"program": "MSc Applied Machine Learning for Creatives",
+			"institution": "Creative Computing Institute, University of the Arts London"
+		},
+		{
+			"id": "2025-ai4m",
+			"date": "Jan. 2025 - Apr. 2025",
+			"role": "Associate Lecturer",
+			"module": "Artificial Intelligence for Media",
+			"program": "MSc Data Science and AI for the Creative Industries",
+			"institution": "Creative Computing Institute, University of the Arts London"
+		},
+		{
+			"id": "2024-stem",
+			"date": "Sept. 2024 - Jan. 2025",
+			"role": "Associate Lecturer",
+			"module": "STEM for Creatives",
+			"program": "MSc Data Science and AI for the Creative Industries",
+			"institution": "Creative Computing Institute, University of the Arts London"
+		},
+		{
+			"id": "2024-gizmo",
+			"date": "Nov. 2024 - Dec. 2024",
+			"role": "Teaching Assistant",
+			"module": "Gizmo: Physical Computing",
+			"program": "MEng Design Engineering",
+			"institution": "Dyson School of Design Engineering, Imperial College London"
+		},
+		{
+			"id": "2022-nlp",
+			"date": "Oct. 2022 - Dec. 2022",
+			"role": "Associate Lecturer",
+			"module": "Natural Language Processing for Creatives",
+			"program": "MSc Data Science and AI for the Creative Industries",
+			"institution": "Creative Computing Institute, University of the Arts London"
+		},
+		{
+			"id": "2022-imdp",
+			"date": "June 2022 - July 2022",
+			"role": "Teaching Assistant",
+			"module": "Interactive Media Design and Production",
+			"program": "MSc BSc(Eng) Telecommunications Engineering with management",
+			"institution": "Queen Mary University of London"
+		},
+		{
+			"id": "2022-id",
+			"date": "Jan. 2022 - May 2022",
+			"role": "Teaching Assistant",
+			"module": "Interaction Design",
+			"program": "BSc Computer Science & BSc Software Engineering for Business",
+			"institution": "Queen Mary University of London"
+		}
+	]
+}

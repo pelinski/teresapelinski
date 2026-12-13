@@ -8,30 +8,35 @@
 // @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
 // @font-face {
 // 	font-family: 'Rainy Hearts';
-// 	src: url('../../public/fonts/RainyHearts.ttf') format('truetype'); /* IE9 Compat Modes */
+// 	src: url('../../fonts/RainyHearts.ttf') format('truetype'); /* IE9 Compat Modes */
 // }
 // @font-face {
 // 	font-family: 'Pixel Arial';
-// 	src: url('../../public/fonts/PIXEARG_.ttf') format('truetype'); /* IE9 Compat Modes */
+// 	src: url('../../fonts/PIXEARG_.ttf') format('truetype'); /* IE9 Compat Modes */
 // }
 
 @font-face {
 	font-family: 'Times New Pixel';
-	src: url('../../public/fonts/TimesNewPixel.ttf') format('truetype'); /* IE9 Compat Modes */
+	src: url('../../fonts/TimesNewPixel.ttf') format('truetype'); /* IE9 Compat Modes */
 }
 // styles
 * {
 	color: variables.$c0;
 	scroll-behavior: smooth;
-	font-family: 'Times New Pixel', monospace;
+	font-family: 'Times New Pixel', 'IBM Plex Mono', monospace;
 	font-weight: lighter;
 	// font-family: 'Comic Neue', system-ui;
 	// font-family: 'Fragment Mono', monospace;
 	// font-family: 'IBM Plex Mono', monospace;
-	font-size: clamp(1rem, 3vw, 1.25rem);
+	font-size: clamp(1rem, 1.5vw + 0.5rem, 1.1rem);
 	line-height: 1em;
-	cursor: url('/cursors/macos-classic/arrow.cur'), auto;
 
+	--anim-scale: 0.1;
+
+	cursor: url('/cursors/macos-classic/arrow.cur'), auto;
+	.underline {
+		text-decoration: underline;
+	}
 	a,
 	.clickable {
 		text-decoration: underline;
@@ -52,7 +57,7 @@
 		padding-left: 0;
 	}
 	#root {
-		background-image: url('../../public/gifs/stars/stars-bg.gif');
+		background-image: url('../../gifs/stars/stars-bg.gif');
 		background-size: 12rem;
 	}
 	main {
@@ -65,6 +70,9 @@
 	body {
 		// background: variables.$black;
 		margin: 0;
+		.csl-bib-body{
+			margin-bottom: 0.6rem;
+		}
 	}
 
 	// selection color

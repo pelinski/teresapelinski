@@ -4,7 +4,8 @@ dist/
 yarn-error.log
 .vscode/
 .DS_Store
-notes.md
 *.mp3
 *.tsbuildinfo
 public/content/parsed/*
+todo.md
+*drafts*

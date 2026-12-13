@@ -1,20 +1,21 @@
-import { useEffect, useState, type JSX } from 'react'
+import { useEffect, type JSX } from 'react'
 import { useParams } from 'react-router-dom'
+
+import { Nav } from './shared/Nav'
+import { Screen } from './shared/Screen'
+
 import { Title } from './screens/Title'
-import { Nav } from './Nav'
-import { Screen } from './Screen'
 import { Research } from './screens/Research'
 import { Projects } from './screens/Projects'
 import { About } from './screens/About'
 import { Now } from './screens/Now'
 import { Blog } from './screens/Blog'
 import { BlogPost } from './screens/BlogPost'
-import { useScrollHandler } from '../Hooks'
+import { Teaching } from './screens/Teaching'
 
 export const PageWrapper: React.FC<{ screen: string }> = ({ screen }): JSX.Element => {
 	const { slug } = useParams()
 	const isBlogPost = screen === 'blog-post' && slug
-	const scrollHandler = useScrollHandler()
 
 	// smooth scroll to screen when loading component
 	useEffect(() => {
@@ -23,33 +24,30 @@ export const PageWrapper: React.FC<{ screen: string }> = ({ screen }): JSX.Eleme
 		}
 	}, [])
 
-	// freeze dynamic components
-	const [isFrozen, setIsFrozen] = useState(false)
-	const frozenState = { isFrozen, setIsFrozen }
-
 	return (
 		<>
-			<Nav className='nav-desktop' frozenState={frozenState} />
+			<Nav className='nav-desktop' />
 			<main>
-				<Screen id='title' scrollHandler={scrollHandler}>
-					<Nav className='nav-mobile' frozenState={frozenState} />
+				<Screen id='title'>
+					<Nav className='nav-mobile' />
 					<Title />
 				</Screen>
-				<Screen id={'about'} scrollHandler={scrollHandler}>
-					<About scrollHandler={scrollHandler} isFrozen={isFrozen} />
+				<Screen id={'about'}>
+					<About />
 				</Screen>
-				<Screen id={'now'} scrollHandler={scrollHandler}>
+				<Screen id={'now'}>
 					<Now />
 				</Screen>
-				<Screen id={'research'} scrollHandler={scrollHandler}>
-					<Research isFrozen={isFrozen} />
+				<Screen id={'research'}>
+					<Research />
 				</Screen>
-				<Screen id={'projects'} scrollHandler={scrollHandler}>
-					<Projects isFrozen={isFrozen} />
+				<Screen id={'teaching'}>
+					<Teaching />
 				</Screen>
-				<Screen id='blog' scrollHandler={scrollHandler}>
-					{isBlogPost ? <BlogPost slug={slug!} /> : <Blog />}
+				<Screen id={'projects'}>
+					<Projects />
 				</Screen>
+				<Screen id='blog'>{isBlogPost ? <BlogPost slug={slug!} /> : <Blog />}</Screen>
 			</main>
 		</>
 	)

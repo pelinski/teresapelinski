@@ -33,5 +33,5 @@
 		// "outFile": "dist/bundle.js"
 		"jsx": "react-jsx"
 	},
-	"include": ["src"]
+	"include": ["src", "scripts/generateRss.cjs", "scripts/parsePosts.mjs"]
 }
